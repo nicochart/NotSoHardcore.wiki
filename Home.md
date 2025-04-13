@@ -8,10 +8,30 @@ Want to play a hardcore game with your friends, but get frustrated when any frie
 
 Not So Hardcore is here to solve this problem. With its lives that regenerate over time, you'll experience the fear of death like in hardcore mode, while still having the option to revive after a while.
 
-You have the ability to configure the maximum number of lives you can get, as well as the regain time of a life.
+# How it works
 
-Checkout the Configuration page (click here) for more info
+Your (default) maximum number of lives is 3.
+
+Each time you die, you lose a life. But no stress, you can regain one life each 1 hour, or using a [Shard of Reviving](https://github.com/nicochart/NotSoHardcore/wiki/Shard-of-Reviving) !
+
+If a player loses all its lives, it will be switched to Spectator mode while waiting for a life to be regained.
+
+You can see your remaining lives and time to regain one life in the [Info Menu](https://github.com/nicochart/NotSoHardcore/wiki/Info-Menu).
+
+The maximum number of lives and the regain time of a life are [configurable](https://github.com/nicochart/NotSoHardcore/wiki/Configuration).
 
 # Wiki Pages
 
 Here is a map of the available pages:
+
+## Info Menu
+
+[Click here to see how to use the Info Menu !](https://github.com/nicochart/NotSoHardcore/wiki/Info-Menu)
+
+## Configuration Page
+
+[Click here to see the Configuration page !](https://github.com/nicochart/NotSoHardcore/wiki/Configuration)
+
+## Shard of Reviving
+
+[Click here to see the Shard of Reviving page !](https://github.com/nicochart/NotSoHardcore/wiki/Shard-of-Reviving)
