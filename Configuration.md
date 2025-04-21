@@ -36,3 +36,11 @@ If set to -1 (or any other negative number), the lives wont regenerate over time
 **Type** : Boolean
 
 This parameter enables (true) or disables (false) the automatic lives count reset when going into creative mode.
+
+# Server configuration
+
+If the mod is running on a server, and a player that is waiting to regain one life disconnects, the life continues to load even if the player is disconnected. His lives number (nbt) will update when he connects.
+
+But (with default server properties), if no player is connected, the server pauses after 60 seconds. The life won't load if the server is paused.
+
+So I encourage you to disable server pausing by setting the "pause-when-empty-seconds" parameter to -1 in server.properties
