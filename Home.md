@@ -20,6 +20,8 @@ You can see your remaining lives and time to regain one life in the [Info Menu](
 
 The maximum number of lives and the regain time of a life are [configurable](https://github.com/nicochart/NotSoHardcore/wiki/Configuration).
 
+If the mod is running on a server, and a player that is waiting to regain one life disconnects, the life continues to load even if the player is disconnected. His lives number (nbt) will update when he connects. Just think about the pause-when-empty-seconds parameter in server.properties (see [config page](https://github.com/nicochart/NotSoHardcore/wiki/Configuration) for more info)
+
 # Wiki Pages
 
 Here is a map of the available pages:
