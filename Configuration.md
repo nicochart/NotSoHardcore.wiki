@@ -13,6 +13,8 @@ At the moment, there is 3 parameters :
 
 If you are connected to a dedicated server, it is the configuration of the dedicated server that is used.
 
+If you want to edit the mod configuration **in-game**, checkout the [Commands page (click here)](https://github.com/nicochart/NotSoHardcore/wiki/Configuration)
+
 ## maxLives
 
 **Default value** : 3
@@ -63,6 +65,8 @@ It is recommended to set it to true if you are playing in singleplayer, or if yo
 
 If the mod is running on a server, and a player that is waiting to regain one life disconnects, the life continues to load even if the player is disconnected. His lives number (nbt) will update when he connects.
 
-But (with default server properties), if no player is connected, the server pauses after 60 seconds. The life won't load if the server is paused.
+But (with default server properties), if no player is connected, the server pauses after 60 seconds. If the server is paused, lives won't load if the mod uses tick-based life regain (useRealtimeRegain = false).
 
-So I encourage you to disable server pausing by setting the "pause-when-empty-seconds" parameter to -1 in server.properties
+So I encourage you to either :
+- disable server pausing by setting the "pause-when-empty-seconds" parameter to -1 in server.properties
+- or use real-time-based life regain instead of tick-based one (set useRealtimeRegain parameter to true).
