@@ -4,7 +4,7 @@ The Config file (config/notsohardcore/config.json) allows you to configurate you
 
 <img src="https://github.com/nicochart/NotSoHardcore/blob/main/wiki_images/config/config.png?raw=true" width="700">
 
-At the moment, there is 3 parameters :
+At the moment, there is 5 parameters :
 - maxLives
 - timeToRegainLife
 - creativeResetsLifeCount
