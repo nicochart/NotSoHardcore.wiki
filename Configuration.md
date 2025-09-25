@@ -8,6 +8,8 @@ At the moment, there is 3 parameters :
 - maxLives
 - timeToRegainLife
 - creativeResetsLifeCount
+- alwaysRenderHardcoreHearts
+- useRealtimeRegain
 
 If you are connected to a dedicated server, it is the configuration of the dedicated server that is used.
 
@@ -36,6 +38,26 @@ If set to -1 (or any other negative number), the lives wont regenerate over time
 **Type** : Boolean
 
 This parameter enables (true) or disables (false) the automatic lives count reset when going into creative mode.
+
+## alwaysRenderHardcoreHearts
+
+**Default value** : true
+
+**Type** : Boolean
+
+This parameter enables (true) or disables (false) the render or hardcore hearts instead of normal hearts (in normal game mode).
+
+Note : The vanilla hardcore game mode will still render hardcore hearts even if alwaysRenderHardcoreHearts is false.
+
+## useRealtimeRegain
+
+**Default value** : false
+
+**Type** : Boolean
+
+This parameter enables (true) or disables (false) the usage of real time (wall-clock) instead of in-game ticks for life-regain time markers.
+
+It is recommended to set it to true if you are playing in singleplayer, or if you are on a dedicated server and prefer to let it pause when it is empty (see below).
 
 # Server configuration
 
