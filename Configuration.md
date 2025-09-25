@@ -13,7 +13,7 @@ At the moment, there is 3 parameters :
 
 If you are connected to a dedicated server, it is the configuration of the dedicated server that is used.
 
-If you want to edit the mod configuration **in-game**, checkout the [Commands page (click here)](https://github.com/nicochart/NotSoHardcore/wiki/Configuration)
+If you want to edit the mod configuration **in-game**, checkout the [Commands page (click here)](https://github.com/nicochart/NotSoHardcore/wiki/Commands)
 
 ## maxLives
 
