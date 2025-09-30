@@ -34,6 +34,10 @@ Here is a map of the available pages:
 
 [Click here to see the Configuration page !](https://github.com/nicochart/NotSoHardcore/wiki/Configuration)
 
+## Commands Page
+
+[Click here to see the Commands page !](https://github.com/nicochart/NotSoHardcore/wiki/Commands)
+
 ## Shard of Reviving
 
 [Click here to see the Shard of Reviving page !](https://github.com/nicochart/NotSoHardcore/wiki/Shard-of-Reviving)
