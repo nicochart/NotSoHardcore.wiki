@@ -4,7 +4,7 @@ The commands allows you to configurate your experience in-game instead of lookin
 
 <img src="https://github.com/nicochart/NotSoHardcore/blob/main/wiki_images/commands/commands.png?raw=true" width="600">
 
-There is 6 commands and their function are detailed below.
+There is 7 commands and their function are detailed below.
 
 ## /nsh info
 
@@ -40,5 +40,15 @@ This defines the maximum number of lives a player can get.
 ## /nsh useRealtime [true / false]
 
 This command enables (true) or disables (false) the usage of real time (wall-clock) instead of in-game ticks for life-regain time markers.
+
+## /nsh respawn [player]
+
+This command forces the respawn of the targeted player. 
+
+If the target player had 0 remaining life before respawning, his remaining life count will be set to 1. Otherwise, his remaining life count remains the same.
+
+This command only works if the target player is in spectator game mode.
+
+##
 
 For more info about any parameter, checkout the [Configuration page (click here)](https://github.com/nicochart/NotSoHardcore/wiki/Configuration) .
