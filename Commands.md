@@ -6,7 +6,7 @@ The commands allows you to configurate your experience in-game instead of lookin
 
 There is 7 commands and their function are detailed below.
 
-## /nsh info
+## /nsh show
 
 Displays (in chat) the current parameters.
 
